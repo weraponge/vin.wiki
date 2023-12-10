@@ -5,7 +5,7 @@ This application serves as a hub to determine the best AI model for various use 
 The purpose of this wiki is to provide documentation that explains the functionality and implementation of this program's components.
 
 ## System Description
-[High-level description page](/Highleveldesc.md)
+[High-level description page](https://github.com/weraponge/vin/wiki/High-Level-Overview)
 
 ## Table of Contents
 
