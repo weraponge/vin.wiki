@@ -20,7 +20,7 @@ The purpose of this wiki is to provide documentation that explains the functiona
 
 ## Where to Start?
 
-[README.md!](/README.md)
+[README.md!](/README.txt)
 
 ## Design
 
