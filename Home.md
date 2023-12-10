@@ -9,7 +9,7 @@ The purpose of this wiki is to provide documentation that explains the functiona
 
 ## Table of Contents
 
-- [AI Model Recommendation Component](/AIModelRecommendationComponent.md)
+- [AI Model Recommendation Component](https://github.com/weraponge/vin/wiki/AI-Model-Recommendation)
 - [User Input Interface](/UserInputInterface.md)
 - [Custom AI Decision Engine](/CustomAIDecisionEngine.md)
 - [API Integration](/APIIntegration.md)
