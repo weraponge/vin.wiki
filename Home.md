@@ -9,7 +9,7 @@ Gain an in-depth understanding of Virtual Intelligence's capabilities and design
 ## Table of Contents
 
 ### Core Components
-- [Content Parsing and Processing](/ContentParsingProcessing.md): Dive into our sophisticated algorithms that extract and organize educational content.
+- [Content Parsing and Processing](https://github.com/weraponge/vin/wiki/Content-Parsing-and-Processing): Dive into our sophisticated algorithms that extract and organize educational content.
 - [Standardized Prompt Generation](/StandardizedPromptGeneration.md): Discover the methodologies behind converting parsed content into standardized prompts for AI utilization.
 - [AI Integration Techniques](/AIIntegration.md): Explore how Virtual Intelligence seamlessly integrates with AI platforms to enhance the learning process.
 
