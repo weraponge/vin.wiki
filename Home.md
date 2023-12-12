@@ -11,7 +11,7 @@ Gain an in-depth understanding of Virtual Intelligence's capabilities and design
 ### Core Components
 - [Content Parsing and Processing](https://github.com/weraponge/vin/wiki/Content-Parsing-and-Processing): Dive into our sophisticated algorithms that extract and organize educational content.
 - [Standardized Prompt Generation](https://github.com/weraponge/vin/wiki/Standardized-Prompt-Generation-Process): Discover the methodologies behind converting parsed content into standardized prompts for AI utilization.
-- [AI Integration Techniques](/AIIntegration.md): Explore how Virtual Intelligence seamlessly integrates with AI platforms to enhance the learning process.
+- [AI Integration Techniques](https://github.com/weraponge/vin/wiki/AI-Integration): Explore how Virtual Intelligence seamlessly integrates with AI platforms to enhance the learning process.
 
 ### User Interaction
 - [User Interface Design](/UserInterface.md): Learn about our user-centric interface, crafted for ease of use and an optimal user experience.
