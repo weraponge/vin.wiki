@@ -1,38 +1,17 @@
-# Welcome to the AI Model Recommendation Web Application Wiki for Group 4!
+# Welcome to the Virtual Intelligence Wiki
 
-This application serves as a hub to determine the best AI model for various use cases. It evaluates and recommends AI models like Google Bard, ChatGPT, Amazon AI, and others based on user input. The application simulates the decision-making process and provides rationale for each recommendation.
-
-The purpose of this wiki is to provide documentation that explains the functionality and implementation of this program's components.
+## Overview
+Virtual Intelligence is an innovative application designed to revolutionize digital education by transforming complex educational materials into structured, AI-friendly formats. Utilizing cutting-edge parsing algorithms, this tool systematically converts textbooks, whitepapers, and PowerPoint presentations into standardized prompts, facilitating seamless AI integration. Our mission is to enhance the efficiency, personalization, and engagement of the learning experience, using technology to make advanced educational content accessible and user-friendly.
 
 ## System Description
-[High-level description page](https://github.com/weraponge/vin/wiki/High-Level-Overview)
+Gain an in-depth understanding of Virtual Intelligence's capabilities and design philosophy in our [High-Level Overview](/HighLevelOverview.md).
 
 ## Table of Contents
 
-- [AI Model Recommendation Component](https://github.com/weraponge/vin/wiki/AI-Model-Recommendation)
-- [User Input Interface](/UserInputInterface.md)
-- [Custom AI Decision Engine](/CustomAIDecisionEngine.md)
-- [API Integration](/APIIntegration.md)
-- [Recommendation Logic](/RecommendationLogic.md)
-- [Rationale Explanation](/RationaleExplanation.md)
-- [Front-End Design](/FrontEndDesign.md)
-- [Back-End Server](/BackEndServer.md)
+### Core Components
+- [Content Parsing and Processing](/ContentParsingProcessing.md): Dive into our sophisticated algorithms that extract and organize educational content.
+- [Standardized Prompt Generation](/StandardizedPromptGeneration.md): Discover the methodologies behind converting parsed content into standardized prompts for AI utilization.
+- [AI Integration Techniques](/AIIntegration.md): Explore how Virtual Intelligence seamlessly integrates with AI platforms to enhance the learning process.
 
-## Where to Start?
-
-[README.txt!](https://github.com/weraponge/vin#readme)
-
-## Design
-
-- [System Architecture](/SystemArchitecture.md)
-- [Front-End Design Specifications](/FrontEndDesignSpecs.md)
-- [Back-End Processing Flow](/BackEndProcessingFlow.md)
-- [API Integration Strategies](/APIIntegrationStrategies.md)
-- [Custom AI Model Training and Implementation](/CustomAIModelTraining.md)
-- [User Interface and Experience Design](/UserInterfaceDesign.md)
-- [Security and Data Handling](/SecurityDataHandling.md)
-
----
-
-Please refer to the individual pages for detailed information on each component and aspect of the application. This documentation is aimed at providing a comprehensive understanding of the system for both developers and users.
-
+### User Interaction
+- [User Interface Design](/UserInterface.md): Learn about our user-centric interface, crafted for ease of use and an optimal user experience.
