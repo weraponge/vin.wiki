@@ -14,4 +14,4 @@ Gain an in-depth understanding of Virtual Intelligence's capabilities and design
 - [AI Integration Techniques](https://github.com/weraponge/vin/wiki/AI-Integration): Explore how Virtual Intelligence seamlessly integrates with AI platforms to enhance the learning process.
 
 ### User Interaction
-- [User Interface Design](/UserInterface.md): Learn about our user-centric interface, crafted for ease of use and an optimal user experience.
+- [User Interface Design](https://github.com/weraponge/vin/wiki/User-Design-Interface): Learn about our user-centric interface, crafted for ease of use and an optimal user experience.
